@@ -1,0 +1,18 @@
+[Adblock Plus 2.0]
+! Title: TorrentSSG ad banner filter
+! Expires: 1 day
+
+||kr03.shotgirl.co^
+||gst-77.com^
+||opss121.com^
+||hol-iu.com^
+||euro247ko.com^
+||lkg11.lkg10.com^
+||ssg15.torrentssg8.com/data/apms/background/
+ssg15.torrentssg8.com##img[src*="/data/apms/background/"]
+ssg15.torrentssg8.com##a[href*="shotgirl.co"]
+ssg15.torrentssg8.com##a[href*="gst-77.com"]
+ssg15.torrentssg8.com##a[href*="opss121.com"]
+ssg15.torrentssg8.com##a[href*="hol-iu.com"]
+ssg15.torrentssg8.com##a[href*="euro247ko.com"]
+ssg15.torrentssg8.com##a[href*="lkg10.com"]
